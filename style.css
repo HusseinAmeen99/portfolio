@@ -1,0 +1,80 @@
+@font-face {
+  font-family: 'LilyScriptOne';
+  src: url('./assets/fonts/LilyScriptOne-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('./assets/fonts/Montserrat-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+:root {
+    --primary-color:#033b4a;
+    --secondary-color:#20c997;
+    --grey:#4a4a4d;
+    --bgPrimary:#ecf0f3;
+ }
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ ul {
+    list-style: none;
+ }
+ a {
+    text-decoration: none;
+ }
+
+ /* Header Start */
+ header {
+    background-color: var(--bgPrimary);
+    height: 100vh;
+ }
+ 
+ header .navbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #ccc;
+    position: fixed;
+    width: 100%;
+    padding: 1.5rem 2rem;
+ }
+
+ header .navbar nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+ }
+
+ header .navbar nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+
+ header .navbar nav ul a {
+    margin: 0 15px;
+    color: var(--primary-color);
+    font-weight: 600;
+ }
+
+ #home #logo {
+    color: var(--primary-color);
+    font-size: 24px;
+    font-weight: 550;
+ }
+ /* Header End */
+
+#logo {
+    font-family: 'LilyScriptOne', sans-serif;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+}
